@@ -1,0 +1,51 @@
+{
+  "widgets": [
+    {
+      "type": "metric",
+      "x": 0, "y": 0, "width": 12, "height": 6,
+      "properties": {
+        "title": "EC2 CPU Utilization",
+        "metrics": [["AWS/EC2", "CPUUtilization", "InstanceId", "REPLACE_WITH_INSTANCE_ID"]],
+        "period": 60,
+        "stat": "Average",
+        "region": "us-east-1"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12, "y": 0, "width": 12, "height": 6,
+      "properties": {
+        "title": "Memory Used % (custom)",
+        "metrics": [["DevOpsAssignment", "mem_used_percent"]],
+        "period": 60,
+        "stat": "Average",
+        "region": "us-east-1"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0, "y": 6, "width": 12, "height": 6,
+      "properties": {
+        "title": "Disk Used % (custom)",
+        "metrics": [["DevOpsAssignment", "disk_used_percent"]],
+        "period": 60,
+        "stat": "Average",
+        "region": "us-east-1"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12, "y": 6, "width": 12, "height": 6,
+      "properties": {
+        "title": "Network In/Out",
+        "metrics": [
+          ["AWS/EC2", "NetworkIn", "InstanceId", "REPLACE_WITH_INSTANCE_ID"],
+          ["AWS/EC2", "NetworkOut", "InstanceId", "REPLACE_WITH_INSTANCE_ID"]
+        ],
+        "period": 60,
+        "stat": "Sum",
+        "region": "us-east-1"
+      }
+    }
+  ]
+}

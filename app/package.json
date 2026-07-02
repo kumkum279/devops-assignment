@@ -1,0 +1,13 @@
+{
+  "name": "devops-assignment-app",
+  "version": "1.0.0",
+  "description": "Sample API for AWS DevOps assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"no tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
