@@ -1,0 +1,6 @@
+*.pem
+infra/trust-policy.json
+infra/s3-scoped-policy.json
+infra/dashboard-final.json
+results.json
+report.html
